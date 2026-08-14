@@ -50,6 +50,6 @@ Full-Stack Development → Mobile Development → AI / Machine Learning
 
 ## 📫 Contact
 
-Email: [your email]
-LinkedIn: [your LinkedIn]
+Email: [takieddinesiad25@gmail.com]
+LinkedIn: [www.linkedin.com/in/siad-taki-eddine-971b93320]
 Portfolio: Coming soon
